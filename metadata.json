@@ -1,0 +1,6 @@
+{
+  "name": "Kopi Nusantara Cloud",
+  "description": "Enterprise Coffee Shop POS & Cloud ERP with multi-branch inventory, real-time Barista KDS, financial analytics, and Supabase integration.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
